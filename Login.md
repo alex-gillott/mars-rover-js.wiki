@@ -3,7 +3,7 @@
 ## Access:
 `/api/login`
 
-The login endpoint is used to gain authentication to the website.
+The login endpoint is used to gain authentication to the member-only portions on the website.
 
 ## Usage:
 
