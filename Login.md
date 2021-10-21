@@ -19,7 +19,6 @@ If invalid credentials or malformed request, returns a 400 error.
 ```json
 {
     "message": "string",
-    "code": 0
 }
 ```
 
