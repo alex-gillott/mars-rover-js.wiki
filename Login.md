@@ -12,7 +12,8 @@ The post looks for two properties:
 * "username" - Plain text of the user's username 
 * "password" - Plain text of the user's password
 
-If credentials are valid, returns a JWT with an accept message
+If credentials are valid, returns a JWT with an accept message.
+
 If invalid credentials or malformed request, returns a 400 error.
 
 #### Response Format
